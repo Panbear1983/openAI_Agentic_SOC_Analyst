@@ -6,6 +6,17 @@ A holistic research repository exploring multiple facets of modern Security Oper
 
 ---
 
+<!-- ghrp:screenshots-start -->
+## Screenshots
+
+> Drawn automatically by the push tool from folder names only — never file contents or data. Repos with their own demo-data scenes show those instead.
+
+![Project map: the folders in this repository (names only, never file contents or data).](docs/screenshots/project-map.svg)
+
+*Project map: the folders in this repository (names only, never file contents or data).*
+
+<!-- ghrp:screenshots-end -->
+
 ## 📋 Table of Contents
 
 - [Repository Overview](#repository-overview)
